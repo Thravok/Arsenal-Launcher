@@ -30,3 +30,7 @@ Optional Microsoft login: `make configure MSA_CLIENT_ID="your-client-id"`. The b
 ## Hack Clients
 
 See [resources/hackclients/README.md](resources/hackclients/README.md).
+
+## Launch accounts
+
+How a launch picks an account and online, offline, or demo mode: [launcher/LAUNCH.md](launcher/LAUNCH.md).
