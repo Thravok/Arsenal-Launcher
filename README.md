@@ -27,6 +27,10 @@ Optional Microsoft login: `make configure MSA_CLIENT_ID="your-client-id"`. The b
 - Do not ship Prism’s bundled Microsoft or CurseForge API keys in public builds; this tree defaults them to empty strings.
 - Set `Launcher_MSA_CLIENT_ID` at configure time for Microsoft login.
 
+## Appearance
+
+Lucide icons, Dark/Bright stylesheets, and macOS window chrome are documented in [launcher/ui/themes/README.md](launcher/ui/themes/README.md).
+
 ## Hack Clients
 
 See [resources/hackclients/README.md](resources/hackclients/README.md).
