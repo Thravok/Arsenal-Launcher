@@ -59,6 +59,9 @@ runs:
       with:
         variant: sccache
         create-symlink: ${{ runner.os != 'Windows' }}
+        # The action default "500MB" is rejected by sccache 0.20+ (Homebrew on
+        # macOS). A bare 1024-based suffix is valid for both 0.14 and 0.20.
+        max-size: 500M
         key: ${{ runner.os }}-${{ runner.arch }}-${{ inputs.artifact-name }}-sccache
 
     - name: Use ccache on debug builds
@@ -105,7 +108,7 @@ runs:
         	fi
         	;;
         *)
-        	echo "# 🚨 The platform \"$platform\" is not supported by vcpkg in CI!" >>"$GITHUB_STEP_SUMMARY"
+        	echo "# 🚨 The platform \"$RUNNER_OS\" is not supported by vcpkg in CI!" >>"$GITHUB_STEP_SUMMARY"
         	exit 1
         	;;
         esac
