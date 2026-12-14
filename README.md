@@ -30,3 +30,7 @@ Optional Microsoft login: `make configure MSA_CLIENT_ID="your-client-id"`. The b
 ## Hack Clients
 
 See [resources/hackclients/README.md](resources/hackclients/README.md).
+
+## Instance home
+
+The main-window grid, side panel, and launch controls are documented in [launcher/ui/INSTANCE_HOME.md](launcher/ui/INSTANCE_HOME.md).
