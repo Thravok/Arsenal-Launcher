@@ -531,7 +531,7 @@ ModDetails ReadLiteModInfo(QByteArray contents)
     return details;
 }
 
-// https://git.sleeping.town/unascribed/NilLoader/src/commit/d7fc87b255fc31019ff90f80d45894927fac6efc/src/main/java/nilloader/api/NilMetadata.java#L64
+// https://git.sleeping.town/exa/NilLoader/src/commit/d7fc87b255fc31019ff90f80d45894927fac6efc/src/main/java/nilloader/api/NilMetadata.java#L64
 ModDetails ReadNilModInfo(QByteArray contents, QString fname)
 {
     ModDetails details;
