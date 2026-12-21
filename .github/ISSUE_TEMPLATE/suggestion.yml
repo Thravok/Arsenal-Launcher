@@ -1,6 +1,6 @@
 name: Suggestion
 description: Make a suggestion
-labels: ["type: enhancement", "status: needs triage"]
+labels: ["enhancement"]
 body:
 - type: markdown
   attributes:

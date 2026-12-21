@@ -13,7 +13,7 @@
 class QDCSS {
     // these are all we need to parse a couple string values out of a css string
     // lots more in the original code, yet to be ported
-    // https://github.com/unascribed/NilLoader/blob/trunk/src/main/java/nilloader/api/lib/qdcss/QDCSS.java
+    // https://git.sleeping.town/exa/NilLoader/src/branch/trunk/src/main/java/nilloader/api/lib/qdcss/QDCSS.java
    public:
     QDCSS(QString);
     std::optional<QString>* get(QString);
