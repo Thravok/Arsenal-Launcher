@@ -30,3 +30,7 @@ Optional Microsoft login: `make configure MSA_CLIENT_ID="your-client-id"`. The b
 ## Hack Clients
 
 See [resources/hackclients/README.md](resources/hackclients/README.md).
+
+## Startup and CLI
+
+Data directory selection, single-instance behavior, and command-line flags are documented in [launcher/STARTUP.md](launcher/STARTUP.md).
